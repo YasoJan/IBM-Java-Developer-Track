@@ -1,0 +1,71 @@
+
+Requirements Gathering
+  - Software Requirements Specification (SRS) Doc encompasses the process of collecting and documenting the set of requirements that the software needs to adhere to 
+    - It may include a set of use cases that describe the business needs and user flows that the software must imple,enhancements
+    - Software requirements can be classified into four broad categories:
+      - Functional
+      - External & User interface
+      - System Features
+      - Non-Functional
+
+Software Design
+  - The process of transforming the requirements into a sturcture that is implementable using code
+  - The software design process turns the requirements into a language the devs can use to write the code 
+    - It makes the requirements into a software solution
+  - Tech lead breaks down the requirements into sets of related components with clearly defined behaviors, boudnaries, and interactions
+    - These components define the system architecture
+  - The design communicates business rules and application logic, application programming, interface design, UI, and database design
+
+Coding
+  - Refers to the characteristics of the code including attributes such as maintainability, readability, testaqbility, and security
+  - Should be: 
+    - clean and consistent
+    - easy to read and maintain
+    - Well documented
+    - efficient
+  - Coding for quality means following a set of coding practices during Development
+    - Following coding standards
+    - Using automated tools like linters to detect stylistic errors
+    - Commenting in teh code itself to make it easier for others to understand
+
+Software Testing
+  - The process of verifying that the software matches established requirements and is free of bugs
+    - The purpose is to find errors, gaps, or missing reqs when compared with stated reqs
+  - Properly tested software ensures reliability, security, performance, and efficiency
+  - Software testing can be automated or done manually
+  - Levels of testing include:
+    - Unit 
+      - Often done by the dev and tests the smallest component of code that can be isolated from the rest of the system
+      - Once components are integrated into the larger product, integration testing occurs
+    - Integration
+    - System 
+    - User acceptance (UAT) / Beta testing
+      - When the software is tested by the intended end user 
+  - Types of testing can be divided into three categories
+    - Functional
+    - Nonfunctional
+    - Regression
+
+Releases
+  - When the newest version of the software is distributed its reffered to as a "release"
+  - Different types of releases are intended for different audiences
+  - Alpha
+    - The first functioning version of the system released to a select group of stake holders. 
+    - Probably contains errors and contains most of the dersired functionality
+  - Beta
+    - Is given to the stakeholders outside the developing org
+    - intention - to try the software under real conditions
+    - Should meet all the functional requirements
+  - General Availabillty (GA)
+    - stable
+    - Audience is all users 
+
+Documentation
+  - Should be provided to both non technical and technical users
+  - System docs are for the technical user 
+  - Techincal users may be other engineers, devs, or architects
+  - System docs explain how the software operates or how to use it
+    - Has README files, inline comments, architecture and design docs, verification information, and maintenance guidelines
+  - User docs are for the nontechnical end users to help them in the use of the use of the product
+    - User docs are in the form of user guides, instructional videos/manuals, online help, and inline help
+

@@ -1,0 +1,62 @@
+
+6 phases --> each is discrete meaning tasks from the previous phase don't overlap with tasks in the next phase
+
+
+Phase 1: Planning 
+  - Requirements are gathered, analyzed, documented and prioritized. 
+  - When planning a software solution you have to take these things in consideration:
+    - Users of the solution
+    - Overall purpose of the solution
+    - Data inputs and outputs
+    - Legal and regulatory compliance 
+    - Risk identification
+    - Qualiity assurance Requirements
+    - Allocation of human and financial resources
+    - Project scheduling
+  - Roles of each team are proposed
+  - Dev teams may produce prototypes during this stage
+    - Prototype is a small scale replica of the product
+      - Used to test basic desiign ideas
+        - Usually occurs in the planning phase but can occur anywhere else when requirements need to be reconsidered
+  - Software Requirement Specification (SRS) Doc --> This is where the requirements of the software are documented
+    - The srs needs to be clearly understood and approved by stakeholders
+    - Devs are involved here to understand these requirements
+
+Phase II: Design 
+  - The requirements from the SRS doc are gathered to develop the software architecture
+  - Team members work together to design the architecture which is reviewed by stakeholders and team
+    - Prototypes can be designed in this phase as well
+
+Phase III: Development
+  - Sometimes called the building phase or the implementation phase
+    - This is when the devs start coding and building once the design doc is completed
+  - Project planners use the design doc to determine and assign coding tasks
+  - Orgs may have standards or guidelines that need to be followed
+
+
+Phase IV: Testing
+  - Once coding is complete the testing phase begins
+  - Some large projects have dedicated testing teams
+  - Code needs to be thoroughly tested to ensure its stable, secure, and meeting requirements
+  - testing can be manual, automated, or a hybrid of both
+  - bugs are tracked, reported, and fixed and code is retested until the software is stable
+  - Some common levels of testing:
+    - Unit testing
+    - Integration Testing
+    - System testing
+    - Acceptance testing
+
+Phase V: Deployment
+  - This is where the application is released into the production environment and made available to Users
+  - This can happen in stages
+    - First it can be released onto a user acceptance testing (UAT) platform
+      - Once the customer signs off on the functionality, it is released to production
+      - This approach can be used for making software available on a website, mobile device app store, or a software distribution server on a corporate network
+
+Phase VI: Maintenance
+  - Happens when the code has been deployed into a production environment
+  - This phase helps to find any other bugs, identify UI issues, and identify other requirements that may have not been listed in the srs doc
+  - Code enhancements can also be id'd at this stage
+  - IF bugs are discovered in this phase that were missed during testing, these errors may need to be fixed for high priority issues
+  
+

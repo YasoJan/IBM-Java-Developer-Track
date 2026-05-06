@@ -1,0 +1,15 @@
+
+
+Goal --> produce software that meets a business' software requirements
+
+History
+
+  - Took shape in the mid 1960s as software became increasingly complex
+  - SDLC inititally used the waterfall method to manage projects
+    - SDLC has since been adapted to be more iterative to respond to customer needs and shifting requirements
+  - Advantages of SDLC
+    - Gives teams a process to follow rather than using an ad hoc approach
+    - There are phases that are well defined so team members know what they shoudl work on and when
+      - Fascilitates communication 
+    - Offers an overview of the process so stakeholders know whats going on
+    - Provides room for iteration 
